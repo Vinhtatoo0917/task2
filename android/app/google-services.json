@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699794108019",
+    "project_id": "baitapnhomv2",
+    "storage_bucket": "baitapnhomv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699794108019:android:2f3036506689d721b4c406",
+        "android_client_info": {
+          "package_name": "com.example.task2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcPUa1qebamjym3I9pWVx9-GvorwSo4kU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
